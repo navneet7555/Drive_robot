@@ -21,7 +21,8 @@ jobs:
           rosdep update
           rosdep install --from-paths src --ignore-src -r -y
 
-      - name: Build and Test 
+      - name: Build and Test
+        shell: bash
         run: |
           source /opt/ros/humble/setup.bash
           colcon build --symlink-install
